@@ -1,0 +1,25 @@
+# Archivos compilados y caché de Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Puntos de control automáticos de Jupyter Notebook
+.ipynb_checkpoints/
+
+# Entornos virtuales
+venv/
+env/
+.venv/
+ENV/
+
+# Configuraciones locales de editores (VS Code / PyCharm)
+.vscode/
+.idea/
+
+# Archivos ocultos del sistema operativo (Windows / Mac)
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Variables de entorno y credenciales (Seguridad)
+.env

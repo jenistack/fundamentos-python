@@ -1,0 +1,3 @@
+Hola, esta es mi primera nota.
+El manejo de archivos en Python es sencillo.
+Fin del archivo.
