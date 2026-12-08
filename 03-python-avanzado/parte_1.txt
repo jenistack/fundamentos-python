@@ -1,0 +1,10 @@
+Línea 01: Registro de usuario ID 1001 - Estado: Activo
+Línea 02: Registro de usuario ID 1002 - Estado: Pendiente
+Línea 03: Registro de usuario ID 1003 - Estado: Activo
+Línea 04: Registro de usuario ID 1004 - Estado: Inactivo
+Línea 05: Registro de usuario ID 1005 - Estado: Activo
+Línea 06: Registro de usuario ID 1006 - Estado: Activo
+Línea 07: Registro de usuario ID 1007 - Estado: Pendiente
+Línea 08: Registro de usuario ID 1008 - Estado: Activo
+Línea 09: Registro de usuario ID 1009 - Estado: Inactivo
+Línea 10: Registro de usuario ID 1010 - Estado: Activo

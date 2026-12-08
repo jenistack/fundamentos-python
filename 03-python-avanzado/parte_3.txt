@@ -1,0 +1,4 @@
+Línea 21: Registro de usuario ID 1021 - Estado: Activo
+Línea 22: Registro de usuario ID 1022 - Estado: Pendiente
+Línea 23: Registro de usuario ID 1023 - Estado: Activo
+Línea 24: Registro de usuario ID 1024 - Estado: Activo

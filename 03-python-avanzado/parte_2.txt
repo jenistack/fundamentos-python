@@ -1,0 +1,10 @@
+Línea 11: Registro de usuario ID 1011 - Estado: Activo
+Línea 12: Registro de usuario ID 1012 - Estado: Pendiente
+Línea 13: Registro de usuario ID 1013 - Estado: Activo
+Línea 14: Registro de usuario ID 1014 - Estado: Activo
+Línea 15: Registro de usuario ID 1015 - Estado: Inactivo
+Línea 16: Registro de usuario ID 1016 - Estado: Activo
+Línea 17: Registro de usuario ID 1017 - Estado: Pendiente
+Línea 18: Registro de usuario ID 1018 - Estado: Activo
+Línea 19: Registro de usuario ID 1019 - Estado: Activo
+Línea 20: Registro de usuario ID 1020 - Estado: Inactivo

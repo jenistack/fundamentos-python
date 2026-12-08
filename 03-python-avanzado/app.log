@@ -1,0 +1,9 @@
+2026-12-08 10:00:01 INFO Inicio del servidor en el puerto 8080
+2026-12-08 10:02:15 INFO Usuario 'ana_gomez' ha iniciado sesión
+2026-12-08 10:05:42 WARNING Uso de memoria al 82%
+2026-12-08 10:08:19 ERROR No se pudo conectar con la base de datos principal
+2026-12-08 10:10:00 INFO Reintentando conexión automática...
+2026-12-08 10:10:05 ERROR Tiempo de espera agotado al consultar el servidor
+2026-12-08 10:12:30 INFO Conexión restablecida correctamente
+2026-12-08 10:15:11 DEBUG Caché limpiada con éxito
+2026-12-08 10:20:47 ERROR Archivo de configuración no encontrado en /etc/app/
