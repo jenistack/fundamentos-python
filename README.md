@@ -21,6 +21,7 @@ Optimización de código y uso de librerías estándar y científicas:
 * **`03-modulo-datetime-calendar.ipynb`:** Manejo y cálculo de fechas, horas y calendarios.
 * **`04-modulo-numpy.ipynb`:** Introducción a arreglos multidimensionales y operaciones vectorizadas.
 * **`05-modulos-math-statistics.ipynb`:** Cálculo matemático, trigonometría y análisis estadístico descriptivo utilizando librerías estándar de Python.
+* **`06-modulos-os-sys.ipynb`:** Interacción con el sistema operativo, gestión de rutas, directorios y parámetros del entorno mediante los módulos `os` y `sys`.
 
 ### 🔴 `03-python-avanzado/`
 Arquitectura de software, persistencia de datos y modularidad:
