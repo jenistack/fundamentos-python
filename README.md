@@ -30,6 +30,7 @@ Arquitectura de software, persistencia de datos y modularidad:
 * **`02-manejo-archivos-excepciones.ipynb`:** Control de errores (`try/except`) y lectura/escritura de ficheros `.txt` y `.json`.
 * **`03-clases-y-objetos-poo.ipynb`:** Programación Orientada a Objetos (clases, herencia y encapsulamiento).
 * **`04-principios-solid.ipynb`:** Aplicación de los principios SOLID para código limpio y mantenible.
+* **`05-programacion-funcional-lambda.ipynb`:** Paradigma funcional mediante expresiones anónimas (`lambda`) y funciones de orden superior (`map`, `filter`, `reduce`).
 * **`generador-contrasenas/`:** Mini-proyecto modular separado en scripts independientes (`creador.py`, `validador.py` y `contrasena_segura.py`).
 
 ## 🛠️ Entorno y herramientas
